@@ -13,6 +13,7 @@ A test build of the combination-morbidity admission checklist for the Clinical R
 ## How it works
 
 - `index.html` is the whole app: one file, with the card data, rules and code embedded. It runs offline once loaded (service worker in `sw.js`).
+- Updates: a new build downloads in the background and waits. An "Update available" button appears in the header; tapping it switches to the new build and reloads. The selected cards stay (they live in the address); Yes/No ticks clear, so the first tap warns if any are set. The app checks for a new build when it comes back to the foreground and once an hour.
 - Nothing about a patient is stored. Selections live only in the page address (for example `#c=copd-exacerbation,influenza&m=hfref`), so a link reproduces a checklist.
 - Rule types: `conflict` (cards disagree and a source settles it), `info` (an interaction with a source), `review` (an overlap with no rule written yet; the clinician decides).
 

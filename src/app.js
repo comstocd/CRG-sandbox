@@ -285,7 +285,45 @@
   renderPicker();
   renderOutput();
 
-  if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    navigator.serviceWorker.register('./sw.js').catch(function () { /* offline cache unavailable; app still works */ });
+  /* Offline cache and "Update available". A new build installs in the background and waits.
+     The button tells it to take over, then the page reloads; the selection survives because it
+     lives in the address. Yes/No ticks do not, so the first tap warns if any are set. */
+  var upd = document.getElementById('upd');
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    var reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (reloading) { location.reload(); }
+    });
+    navigator.serviceWorker.register('./sw.js').then(function (reg) {
+      function offer(worker) {
+        if (!worker || !navigator.serviceWorker.controller) { return; } /* first install: nothing to update */
+        upd.hidden = false;
+        upd.disabled = false;
+        upd.textContent = 'Update available';
+        delete upd.dataset.armed;
+        upd.onclick = function () {
+          var ticks = Object.keys(yesno).some(function (k) { return yesno[k] !== undefined; });
+          if (ticks && !upd.dataset.armed) {
+            upd.dataset.armed = '1';
+            upd.textContent = 'Yes/No ticks will clear. Tap again to update';
+            return;
+          }
+          upd.disabled = true;
+          upd.textContent = 'Updating';
+          if (worker.state === 'activated') { location.reload(); return; } /* another tab already updated */
+          reloading = true;
+          worker.postMessage({ type: 'SKIP_WAITING' });
+        };
+      }
+      if (reg.waiting) { offer(reg.waiting); }
+      reg.addEventListener('updatefound', function () {
+        var w = reg.installing;
+        if (!w) { return; }
+        w.addEventListener('statechange', function () { if (w.state === 'installed') { offer(w); } });
+      });
+      function check() { reg.update().catch(function () { /* offline: try again later */ }); }
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { check(); } });
+      setInterval(check, 60 * 60 * 1000);
+    }).catch(function () { /* offline cache unavailable; app still works */ });
   }
 })();
