@@ -1,0 +1,12 @@
+[
+  {"id": "hfref", "label": "HFrEF (EF 40% or less)"},
+  {"id": "ckd", "label": "CKD or ESRD"},
+  {"id": "cirrhosis", "label": "Cirrhosis"},
+  {"id": "diabetes", "label": "Diabetes"},
+  {"id": "anticoag", "label": "On anticoagulation"},
+  {"id": "immunosuppressed", "label": "Immunosuppressed"},
+  {"id": "mdr", "label": "Prior MRSA, Pseudomonas or other MDR organism"},
+  {"id": "frailty", "label": "Frailty or dementia"},
+  {"id": "pregnancy", "label": "Pregnancy"},
+  {"id": "long-qt", "label": "Long QT"}
+]

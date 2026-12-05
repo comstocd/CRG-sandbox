@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Flu + COPD exacerbation with HFrEF (the design case)",
+    "select": {"cards": ["copd-exacerbation", "influenza"], "mods": ["hfref"]},
+    "expect": {
+      "fired_include": ["steroids-flu-copd", "zanamivir-copd", "hf-therapy-in-copd", "gdmt-hfref", "diuretic-hypercapnia", "niv-both"],
+      "fired_exclude": ["flu-test", "steroids-two-regimens", "steroids-cap-copd"],
+      "conflicts": 1,
+      "highlight": {"card": "influenza", "match": "Not for influenza, unless indicated for another reason"},
+      "mods_without_rules": []
+    }
+  },
+  {
+    "name": "CAP + COPD exacerbation: shared workup merges, steroid and antibiotic reviews fire",
+    "select": {"cards": ["cap", "copd-exacerbation"], "mods": []},
+    "expect": {
+      "fired_include": ["steroids-cap-copd", "steroids-two-regimens", "copd-pneumonia-pathway", "flu-test"],
+      "fired_exclude": ["steroids-flu-copd"],
+      "conflicts": 0,
+      "workup_item": {"text": "CBC, BMP", "cards": ["cap", "copd-exacerbation"]}
+    }
+  },
+  {
+    "name": "Sepsis + AF with RVR with HFrEF",
+    "select": {"cards": ["sepsis", "af-rvr"], "mods": ["hfref"]},
+    "expect": {
+      "fired_include": ["sepsis-fluids-hf", "af-hfref", "af-sepsis-anticoag", "gdmt-hfref"],
+      "fired_exclude": ["flu-test"],
+      "highlight": {"card": "af-rvr", "match": "Beta blocker. No IV non-dihydropyridine CCB (harm)"}
+    }
+  },
+  {
+    "name": "Heart failure alone prompts flu testing",
+    "select": {"cards": ["heart-failure"], "mods": []},
+    "expect": {"fired_include": ["flu-test"], "fired_exclude": ["hf-precipitant-infection"]}
+  },
+  {
+    "name": "Heart failure + influenza: no testing prompt, infection is a precipitant",
+    "select": {"cards": ["heart-failure", "influenza"], "mods": []},
+    "expect": {"fired_include": ["hf-precipitant-infection"], "fired_exclude": ["flu-test"]}
+  },
+  {
+    "name": "Single red card: no rules, level of care comes from the card",
+    "select": {"cards": ["acs-hospitalist"], "mods": []},
+    "expect": {"fired_count": 0, "level_section": "acs-hospitalist"}
+  },
+  {
+    "name": "Modifier with no rules is reported, not silently ignored",
+    "select": {"cards": ["cap"], "mods": ["ckd"]},
+    "expect": {"fired_count": 0, "mods_without_rules": ["ckd"]}
+  },
+  {
+    "name": "Unknown ids are dropped",
+    "select": {"cards": ["cap", "not-a-card"], "mods": ["not-a-mod"]},
+    "expect": {"cards_count": 1}
+  }
+]

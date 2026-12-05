@@ -1,0 +1,223 @@
+{
+  "rules_verified": "2026-12-05",
+  "rules": [
+    {
+      "id": "steroids-flu-copd",
+      "type": "conflict",
+      "when": {"all": ["card:influenza", "card:copd-exacerbation"]},
+      "title": "Systemic steroids: give the COPD course despite influenza",
+      "text": "Prednisone 40 mg daily x5 days, from the COPD card, not the severe-CAP hydrocortisone regimen. IDSA advises against corticosteroids for influenza unless they are indicated for another reason, and names COPD exacerbation as one.",
+      "highlights": [
+        {"card": "influenza", "match": "Not for influenza, unless indicated for another reason"},
+        {"card": "copd-exacerbation", "match": "Prednisone 40 mg daily x5 days"}
+      ],
+      "sources": [
+        {"name": "IDSA Influenza 2019", "file": "037", "locator": "Rec 30 and its evidence summary"},
+        {"name": "GOLD 2027 Report", "file": "423", "locator": "ch. 4, systemic corticosteroids"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "steroids-cap-copd",
+      "type": "info",
+      "when": {"all": ["card:cap", "card:copd-exacerbation"]},
+      "title": "Steroids with CAP and a COPD exacerbation",
+      "text": "The CAP card allows steroids for another indication such as a COPD exacerbation: give the COPD course (prednisone 40 mg daily x5 days).",
+      "highlights": [
+        {"card": "cap", "match": "No (strong), unless another indication such as COPD exacerbation"}
+      ],
+      "sources": [
+        {"name": "ATS/IDSA CAP 2019", "file": "363", "locator": "CAP card, step 5"},
+        {"name": "GOLD 2027 Report", "file": "423", "locator": "ch. 4, systemic corticosteroids"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "steroids-two-regimens",
+      "type": "review",
+      "when": {"all": ["card:copd-exacerbation"], "any": ["card:sepsis", "card:cap"]},
+      "title": "Two steroid regimens can apply",
+      "text": "Septic shock or severe CAP (hydrocortisone 200 mg/day on the Sepsis and CAP cards) and the COPD prednisone course can both be triggered. No interaction rule has been written for this yet: choose one regimen and document why.",
+      "highlights": [],
+      "sources": [
+        {"name": "Sepsis card (SSC 2026)", "file": "070", "locator": "step 4, steroids"},
+        {"name": "CAP card (ATS/IDSA CAP 2019)", "file": "363", "locator": "step 4, severe"},
+        {"name": "COPD card (GOLD 2027)", "file": "423", "locator": "step 4, steroids"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hf-therapy-in-copd",
+      "type": "info",
+      "when": {"all": ["card:copd-exacerbation"], "any": ["mod:hfref", "card:heart-failure"]},
+      "title": "Keep heart failure therapy, including the beta-blocker",
+      "text": "During COPD exacerbations, heart failure therapies should generally be continued, as withdrawal may worsen outcomes. Beta1-blockers are recommended in heart failure with COPD.",
+      "highlights": [],
+      "sources": [
+        {"name": "GOLD 2027 Report", "file": "423", "locator": "comorbidities, heart failure"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "gdmt-hfref",
+      "type": "info",
+      "when": {"all": ["mod:hfref"]},
+      "title": "HFrEF: continue home GDMT",
+      "text": "Continue and optimize preexisting GDMT unless contraindicated. Don't stop it routinely for a mild creatinine rise or asymptomatic low blood pressure.",
+      "highlights": [
+        {"card": "heart-failure", "match": "Continue and optimize unless contraindicated"}
+      ],
+      "sources": [
+        {"name": "AHA/ACC/HFSA HF 2022", "file": "002", "locator": "hospitalized HFrEF, Recs 1-2"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "diuretic-hypercapnia",
+      "type": "info",
+      "when": {"all": ["card:copd-exacerbation"], "any": ["mod:hfref", "card:heart-failure"]},
+      "title": "Loop diuretics in a hypercapnic patient",
+      "text": "Oxygen and loop diuretics are indicated for pulmonary edema with hypoxemia; watch for metabolic alkalosis in hypercapnic patients.",
+      "highlights": [],
+      "sources": [
+        {"name": "GOLD 2027 Report", "file": "423", "locator": "comorbidities, heart failure"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "niv-both",
+      "type": "info",
+      "when": {"all": ["card:copd-exacerbation"], "any": ["mod:hfref", "card:heart-failure"]},
+      "title": "NIV serves both conditions",
+      "text": "Acidotic hypercapnia (COPD card) and acute pulmonary edema are each NIV indications. GOLD notes NIV may increase right ventricular afterload in selected patients.",
+      "highlights": [],
+      "sources": [
+        {"name": "ERS/ATS NIV 2017", "file": "062", "locator": "COPD and cardiogenic pulmonary edema recs"},
+        {"name": "GOLD 2027 Report", "file": "423", "locator": "comorbidities, heart failure"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "zanamivir-copd",
+      "type": "info",
+      "when": {"all": ["card:influenza", "card:copd-exacerbation"]},
+      "title": "Oseltamivir, not inhaled zanamivir",
+      "text": "With COPD or asthma, a non-inhaled antiviral may be safer because of bronchospasm risk.",
+      "highlights": [
+        {"card": "influenza", "match": "Oral antiviral preferred over inhaled zanamivir"}
+      ],
+      "sources": [
+        {"name": "IDSA Influenza 2019", "file": "037", "locator": "patients with underlying lung disease"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "flu-test",
+      "type": "info",
+      "when": {"any": ["card:copd-exacerbation", "card:heart-failure"], "none": ["card:influenza"]},
+      "title": "Test for influenza",
+      "text": "Test for influenza on admission in every patient with acute worsening of chronic cardiopulmonary disease. Positive: add the Influenza card.",
+      "highlights": [],
+      "sources": [
+        {"name": "IDSA Influenza 2019", "file": "037", "locator": "testing recs, hospitalized patients"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "af-hfref",
+      "type": "info",
+      "when": {"all": ["card:af-rvr", "mod:hfref"]},
+      "title": "AF rate control with HFrEF",
+      "text": "LVEF 40% or less: beta-blocker; no IV diltiazem or verapamil (harm).",
+      "highlights": [
+        {"card": "af-rvr", "match": "Beta blocker. No IV non-dihydropyridine CCB (harm)"}
+      ],
+      "sources": [
+        {"name": "ACC/AHA/ACCP/HRS AF 2023", "file": "003", "locator": "acute rate control (AF card, step 4)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "af-sepsis-anticoag",
+      "type": "info",
+      "when": {"all": ["card:af-rvr", "card:sepsis"]},
+      "title": "Anticoagulation for AF during sepsis",
+      "text": "During critical illness from sepsis, the benefit of anticoagulation for stroke prevention is uncertain (2b).",
+      "highlights": [],
+      "sources": [
+        {"name": "ACC/AHA/ACCP/HRS AF 2023", "file": "003", "locator": "sec. 10.10"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "sepsis-fluids-hf",
+      "type": "info",
+      "when": {"all": ["card:sepsis"], "any": ["mod:hfref", "card:heart-failure"]},
+      "title": "Fluids in sepsis with heart failure",
+      "text": "Initial: 30 mL/kg or more for hypoperfusion or shock (Sepsis card); SSC notes that missing it within 3 h was associated with worse outcomes, including in heart failure. After that: a liberal or restrictive strategy chosen by patient factors, which SSC says include heart failure. Reassess often.",
+      "highlights": [
+        {"card": "sepsis", "match": "Hypoperfusion or shock: >=30 mL/kg IV crystalloid in the first 3 h"}
+      ],
+      "sources": [
+        {"name": "Surviving Sepsis Campaign 2026", "file": "070", "locator": "initial fluid evidence summary; Rec 48 and remark"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "mdr-cap",
+      "type": "info",
+      "when": {"all": ["card:cap", "mod:mdr"]},
+      "title": "CAP step 2 is Yes",
+      "text": "Blood and sputum cultures plus MRSA nasal PCR (step 3). Prior isolate: cover now; otherwise coverage per step 4.",
+      "highlights": [
+        {"card": "cap", "match": "Prior respiratory isolation of MRSA"}
+      ],
+      "sources": [
+        {"name": "ATS/IDSA CAP 2019", "file": "363", "locator": "CAP card, steps 2-4"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "mdr-sepsis",
+      "type": "info",
+      "when": {"all": ["card:sepsis", "mod:mdr"]},
+      "title": "Sepsis step 2 is Yes",
+      "text": "Colonized with or prior infection by an MDR organism: cover that organism.",
+      "highlights": [
+        {"card": "sepsis", "match": "Colonized with, or prior infection by, an MDR organism"}
+      ],
+      "sources": [
+        {"name": "Surviving Sepsis Campaign 2026", "file": "070", "locator": "Sepsis card, step 2"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hf-precipitant-infection",
+      "type": "info",
+      "when": {"all": ["card:heart-failure"], "any": ["card:cap", "card:sepsis", "card:influenza"]},
+      "title": "Infection is a listed heart failure precipitant",
+      "text": "Treat the infection on its own card (HF card, step 2).",
+      "highlights": [
+        {"card": "heart-failure", "match": "Infection (pneumonia, UTI)"}
+      ],
+      "sources": [
+        {"name": "AHA/ACC/HFSA HF 2022", "file": "002", "locator": "Table 21"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "copd-pneumonia-pathway",
+      "type": "review",
+      "when": {"all": ["card:copd-exacerbation", "card:cap"]},
+      "title": "Pneumonia goes on its own pathway",
+      "text": "The COPD card sends pneumonia to the CAP pathway. Both cards list antibiotics: check the two regimens for duplication. No interaction rule has been written for this yet.",
+      "highlights": [
+        {"card": "copd-exacerbation", "match": "Pneumonia (use the CAP tab)"}
+      ],
+      "sources": [
+        {"name": "COPD card (GOLD 2027)", "file": "423", "locator": "step 2, mimics and contributors"}
+      ],
+      "verified": "2026-12-05"
+    }
+  ]
+}
