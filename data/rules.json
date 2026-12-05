@@ -218,6 +218,227 @@
         {"name": "COPD card (GOLD 2027)", "file": "423", "locator": "step 2, mimics and contributors"}
       ],
       "verified": "2026-12-05"
+    },
+    {
+      "id": "ckd-oseltamivir",
+      "type": "conflict",
+      "when": {"all": ["card:influenza", "mod:ckd"]},
+      "title": "Oseltamivir: dose for renal function",
+      "text": "Treatment dose by creatinine clearance: >60-90 mL/min, 75 mg BID x5 days; >30-60, 30 mg BID x5 days; >10-30, 30 mg once daily x5 days; hemodialysis, 30 mg now, then 30 mg after every dialysis session (no more than 5 days); CAPD, a single 30 mg dose; ESRD not on dialysis, not recommended.",
+      "highlights": [
+        {"card": "influenza", "match": "Oseltamivir 75 mg PO BID x5 days; adjust for renal function"}
+      ],
+      "sources": [
+        {"name": "Tamiflu FDA prescribing information (rev 08/2019)", "file": "web: gene.com/download/pdf/tamiflu_prescribing.pdf", "locator": "section 2.4, Table 2; section 1.3"},
+        {"name": "IDSA Influenza 2019", "file": "037", "locator": "adult dosing text: dosage adjustment indicated for reduced renal function"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ckd-acs-anticoag",
+      "type": "conflict",
+      "when": {"all": ["card:acs-hospitalist", "mod:ckd"]},
+      "title": "Anticoagulant dose with CrCl <30",
+      "text": "Enoxaparin at CrCl <30 mL/min: 1 mg/kg SC once daily for unstable angina or NSTEMI, not q12h. STEMI under 75: 30 mg IV bolus plus 1 mg/kg SC once daily; 75 or older: 1 mg/kg SC once daily, no bolus. CrCl 30-80: no dose change, but watch for bleeding. Fondaparinux: avoid at CrCl <30 (Beers, older adults).",
+      "highlights": [
+        {"card": "acs-hospitalist", "match": "enoxaparin or fondaparinux if no early invasive plan"}
+      ],
+      "sources": [
+        {"name": "Lovenox FDA prescribing information (rev 5/2025)", "file": "web: DailyMed setid 3d263380-4f44-4fd8-aa2a-e69702ab258f", "locator": "section 2.3, severe renal impairment table and note"},
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 6, kidney function (applies to adults 65 and older)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ckd-af-doac",
+      "type": "info",
+      "when": {"all": ["card:af-rvr", "mod:ckd"]},
+      "title": "DOAC choice and dose with CKD",
+      "text": "Apixaban for AF: 5 mg BID; 2.5 mg BID if at least 2 of age >=80, weight <=60 kg, creatinine >=1.5 mg/dL (FDA label). Beers 2023, older adults: dabigatran, avoid at CrCl <30; rivaroxaban, reduce at CrCl 15-50 and avoid <15; edoxaban, reduce at 15-50 and avoid <15 or >95. Dofetilide: reduce at CrCl 20-59, avoid <20.",
+      "highlights": [
+        {"card": "af-rvr", "match": "DOAC over warfarin"}
+      ],
+      "sources": [
+        {"name": "Eliquis FDA prescribing information (2025)", "file": "web: accessdata.fda.gov/drugsatfda_docs/label/2025/202155Orig1s039,s040lbl.pdf", "locator": "Highlights, Dosage and Administration 2.1"},
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 6, kidney function (applies to adults 65 and older)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ckd-cuti-dosing",
+      "type": "info",
+      "when": {"all": ["card:cuti", "mod:ckd"]},
+      "title": "cUTI antibiotic doses with CKD",
+      "text": "The cUTI card doses assume normal renal function. Beers 2023, older adults: ciprofloxacin, reduce at CrCl <30; TMP-SMX, reduce at CrCl 15-29 and avoid <15 (hyperkalemia risk, especially with an ACE inhibitor, ARB or ARNI); nitrofurantoin, avoid at <30 (not a cUTI drug anyway). Adjust the other agents per label or pharmacy.",
+      "highlights": [
+        {"card": "cuti", "match": "TMP-SMX 800/160 mg PO q12h"}
+      ],
+      "sources": [
+        {"name": "IDSA Complicated UTI 2025", "file": "033", "locator": "Part 2, Tables 2 and 3 (doses for normal renal function)"},
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 6, kidney function (applies to adults 65 and older)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ckd-delirium-drugs",
+      "type": "info",
+      "when": {"all": ["card:delirium-falls", "mod:ckd"]},
+      "title": "Renally cleared drugs that cause CNS effects",
+      "text": "Beers 2023, older adults: gabapentin and pregabalin, reduce at CrCl <60; levetiracetam, reduce at CrCl <=80; baclofen, avoid at eGFR <60 (encephalopathy); famotidine and cimetidine, reduce at CrCl <50 (mental status changes); tramadol, reduce immediate-release and avoid extended-release at CrCl <30; ciprofloxacin, reduce at CrCl <30 (CNS effects).",
+      "highlights": [
+        {"card": "delirium-falls", "match": "benzodiazepines and other sedatives, anticholinergics"}
+      ],
+      "sources": [
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 6, kidney function (applies to adults 65 and older)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ckd-aki-drugs",
+      "type": "info",
+      "when": {"all": ["card:aki", "mod:ckd"]},
+      "title": "AKI on CKD: drugs to stop or adjust",
+      "text": "Beers 2023, older adults: NSAIDs, avoid at CrCl <30; spironolactone, triamterene and amiloride, avoid at CrCl <30 (hyperkalemia). KDIGO stage 2 and 3: check every drug's dosing.",
+      "highlights": [
+        {"card": "aki", "match": "stop nephrotoxic agents when possible"}
+      ],
+      "sources": [
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 6, kidney function (applies to adults 65 and older)"},
+        {"name": "KDIGO AKI 2012", "file": "074", "locator": "Figure 4, stage-based management"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "chest-pain-contrast",
+      "type": "info",
+      "when": {"all": ["card:chest-pain"], "any": ["mod:ckd", "card:aki"]},
+      "title": "CCTA contrast with kidney disease",
+      "text": "At increased risk of contrast-associated AKI, consider functional testing instead of CCTA. If iodinated contrast is used: lowest possible dose, iso- or low-osmolar agent, and IV volume expansion with isotonic saline or sodium bicarbonate; oral fluids alone are not enough.",
+      "highlights": [
+        {"card": "chest-pain", "match": "CCTA to exclude plaque and obstructive CAD"}
+      ],
+      "sources": [
+        {"name": "KDIGO AKI 2012", "file": "074", "locator": "4.2.2, 4.3.1, 4.3.2, 4.4.1, 4.4.2"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hyponatremia-alcohol-ods",
+      "type": "conflict",
+      "when": {"all": ["card:hyponatremia", "card:alcohol-withdrawal-severe"]},
+      "title": "Sodium correction limit with alcohol use",
+      "text": "Alcoholism puts the patient at high risk of osmotic demyelination: keep the sodium rise to 8 mmol/L or less in any 24 h (goal 4-6 per day), tighter than the ESE limit of 10 in the first 24 h. Hypokalemia and malnutrition are further high-risk factors.",
+      "highlights": [
+        {"card": "hyponatremia", "match": "High risk: 8 mmol/L in 24 h"}
+      ],
+      "sources": [
+        {"name": "US Expert Panel Hyponatremia 2013", "file": "519", "locator": "ODS recommendation box and Table 3"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hyponatremia-cirrhosis-ods",
+      "type": "conflict",
+      "when": {"all": ["card:hyponatremia", "mod:cirrhosis"]},
+      "title": "Sodium correction limit with advanced liver disease",
+      "text": "Advanced liver disease puts the patient at high risk of osmotic demyelination: keep the sodium rise to 8 mmol/L or less in any 24 h (goal 4-6 per day), tighter than the ESE limit of 10 in the first 24 h.",
+      "highlights": [
+        {"card": "hyponatremia", "match": "High risk: 8 mmol/L in 24 h"}
+      ],
+      "sources": [
+        {"name": "US Expert Panel Hyponatremia 2013", "file": "519", "locator": "ODS recommendation box and Table 3"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "delirium-alcohol-benzo",
+      "type": "info",
+      "when": {"all": ["card:delirium-falls", "card:alcohol-withdrawal-severe"]},
+      "title": "Benzodiazepines: alcohol withdrawal is the exception",
+      "text": "APA advises against benzodiazepines in delirium unless there is a specific indication; Beers notes a benzodiazepine for alcohol withdrawal may be reasonable. Use the Alcohol Withdrawal card regimen.",
+      "highlights": [
+        {"card": "delirium-falls", "match": "No, unless a specific indication (for example alcohol withdrawal)"},
+        {"card": "alcohol-withdrawal-severe", "match": "First-line; long-acting preferred"}
+      ],
+      "sources": [
+        {"name": "APA Delirium 2025", "file": "030b", "locator": "Statement 10"},
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "benzodiazepine caveat (alcohol withdrawal)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "cellulitis-diabetes-steroid",
+      "type": "conflict",
+      "when": {"all": ["card:cellulitis", "mod:diabetes"]},
+      "title": "No adjunctive prednisone with diabetes",
+      "text": "IDSA's weak suggestion of prednisone 40 mg daily x7 days applies to nondiabetic adults only.",
+      "highlights": [
+        {"card": "cellulitis", "match": "Prednisone 40 mg daily x7 days could be considered if not diabetic"}
+      ],
+      "sources": [
+        {"name": "IDSA SSTI 2014", "file": "032", "locator": "Rec 19 and evidence summary"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "cdi-other-antibiotics",
+      "type": "info",
+      "when": {"all": ["card:c-diff"], "any": ["card:cuti", "card:cellulitis", "card:cap"]},
+      "title": "C. difficile with another infection",
+      "text": "Stop the inciting antibiotic as soon as possible. If the other infection still needs treatment, keep its course as short as its card allows: cUTI, fluoroquinolone 5-7 days or other agent 7 days; cellulitis, 5 days; CAP, per the CAP duration row.",
+      "highlights": [
+        {"card": "c-diff", "match": "Stop as soon as possible"}
+      ],
+      "sources": [
+        {"name": "IDSA/SHEA CDI 2017", "file": "294", "locator": "executive summary: discontinue the inciting antibiotic"},
+        {"name": "IDSA Complicated UTI 2025", "file": "033", "locator": "Part 4, Rec I"},
+        {"name": "IDSA SSTI 2014", "file": "032", "locator": "Rec 15"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ugib-anticoag",
+      "type": "info",
+      "when": {"all": ["card:ugib", "mod:anticoag"]},
+      "title": "GI bleeding on an anticoagulant",
+      "text": "Use the antithrombotic rows in UGIB step 1. Warfarin: no FFP or vitamin K; PCC only if reversal is needed. DOAC: no routine reversal; idarucizumab or andexanet only for a life-threatening bleed with a dose in the past 24 h.",
+      "highlights": [
+        {"card": "ugib", "match": "no FFP, no vitamin K"},
+        {"card": "ugib", "match": "no routine PCC, idarucizumab or andexanet"}
+      ],
+      "sources": [
+        {"name": "ACG-CAG Anticoagulants and Antiplatelets in GI Bleeding 2022", "file": "229", "locator": "Recs 1-7 and reversal text"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "ugib-syncope",
+      "type": "info",
+      "when": {"all": ["card:ugib", "card:syncope"]},
+      "title": "Syncope with GI bleeding",
+      "text": "Syncope adds 2 points to the Glasgow-Blatchford score, so the patient is not very low risk. Severe anemia or GI bleeding is a serious condition that warrants hospital evaluation of syncope.",
+      "highlights": [
+        {"card": "syncope", "match": "severe anemia or GI bleeding"}
+      ],
+      "sources": [
+        {"name": "ACG UGIB 2021", "file": "100", "locator": "Table 2, Glasgow-Blatchford score"},
+        {"name": "ACC/AHA/HRS Syncope 2017", "file": "005", "locator": "Table 7"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "cuti-sepsis",
+      "type": "info",
+      "when": {"all": ["card:cuti", "card:sepsis"]},
+      "title": "Urosepsis: which card for what",
+      "text": "Empiric antibiotic: the cUTI sepsis row, chosen with the 4-step approach (antibiogram susceptibility >=80% for the likely organism, >=90% in septic shock). Resuscitation, cultures and timing: the Sepsis card.",
+      "highlights": [
+        {"card": "cuti", "match": "One of: ceftriaxone 1-2 g IV daily or cefepime 1-2 g IV q8-12h"}
+      ],
+      "sources": [
+        {"name": "IDSA Complicated UTI 2025", "file": "033", "locator": "Part 2, Rec I, Table 1, Figure 1"}
+      ],
+      "verified": "2026-12-05"
     }
   ]
 }

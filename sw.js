@@ -1,5 +1,5 @@
 /* Service worker: caches the app so it runs offline. CACHE changes on every build, which retires the old cache. */
-var CACHE = 'admit-builder-test-0.1.0-d1743cb962';
+var CACHE = 'admit-builder-test-0.2.0-08b305426e';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', function (event) {

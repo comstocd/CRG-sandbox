@@ -45,7 +45,7 @@
     "expect": {"fired_count": 0, "level_section": "acs-hospitalist"}
   },
   {
-    "name": "Modifier with no rules is reported, not silently ignored",
+    "name": "Modifier with no rule for the selected cards is reported, not silently ignored (CKD has rules, none for CAP)",
     "select": {"cards": ["cap"], "mods": ["ckd"]},
     "expect": {"fired_count": 0, "mods_without_rules": ["ckd"]}
   },
@@ -53,5 +53,80 @@
     "name": "Unknown ids are dropped",
     "select": {"cards": ["cap", "not-a-card"], "mods": ["not-a-mod"]},
     "expect": {"cards_count": 1}
+  },
+  {
+    "name": "Influenza with CKD: oseltamivir renal dose conflict",
+    "select": {"cards": ["influenza"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["ckd-oseltamivir"], "conflicts": 1, "highlight": {"card": "influenza", "match": "Oseltamivir 75 mg PO BID x5 days; adjust for renal function"}, "mods_without_rules": []}
+  },
+  {
+    "name": "ACS with CKD: enoxaparin and fondaparinux at CrCl <30",
+    "select": {"cards": ["acs-hospitalist"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["ckd-acs-anticoag"], "conflicts": 1, "highlight": {"card": "acs-hospitalist", "match": "enoxaparin or fondaparinux if no early invasive plan"}}
+  },
+  {
+    "name": "AF with CKD: DOAC dosing note",
+    "select": {"cards": ["af-rvr"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["ckd-af-doac"], "highlight": {"card": "af-rvr", "match": "DOAC over warfarin"}}
+  },
+  {
+    "name": "Urosepsis with CKD (census: GN bacteremia)",
+    "select": {"cards": ["cuti", "sepsis"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["cuti-sepsis", "ckd-cuti-dosing"], "fired_exclude": ["cdi-other-antibiotics"], "mods_without_rules": []}
+  },
+  {
+    "name": "Delirium with alcohol withdrawal and CKD",
+    "select": {"cards": ["delirium-falls", "alcohol-withdrawal-severe"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["delirium-alcohol-benzo", "ckd-delirium-drugs"], "highlight": {"card": "alcohol-withdrawal-severe", "match": "First-line; long-acting preferred"}}
+  },
+  {
+    "name": "AKI on CKD with chest pain: drug and contrast notes",
+    "select": {"cards": ["aki", "chest-pain"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["ckd-aki-drugs", "chest-pain-contrast"]}
+  },
+  {
+    "name": "Chest pain with AKI, no CKD: contrast note still fires",
+    "select": {"cards": ["chest-pain", "aki"], "mods": []},
+    "expect": {"fired_include": ["chest-pain-contrast"], "fired_exclude": ["ckd-aki-drugs"]}
+  },
+  {
+    "name": "Chest pain alone: no contrast note",
+    "select": {"cards": ["chest-pain"], "mods": []},
+    "expect": {"fired_count": 0, "level_section": "chest-pain"}
+  },
+  {
+    "name": "Hyponatremia with alcohol withdrawal: 8 mmol/L limit",
+    "select": {"cards": ["hyponatremia", "alcohol-withdrawal-severe"], "mods": []},
+    "expect": {"fired_include": ["hyponatremia-alcohol-ods"], "fired_exclude": ["delirium-alcohol-benzo"], "conflicts": 1}
+  },
+  {
+    "name": "Hyponatremia with cirrhosis: 8 mmol/L limit",
+    "select": {"cards": ["hyponatremia"], "mods": ["cirrhosis"]},
+    "expect": {"fired_include": ["hyponatremia-cirrhosis-ods"], "conflicts": 1, "highlight": {"card": "hyponatremia", "match": "High risk: 8 mmol/L in 24 h"}}
+  },
+  {
+    "name": "Cellulitis with diabetes: no adjunctive steroid",
+    "select": {"cards": ["cellulitis"], "mods": ["diabetes"]},
+    "expect": {"fired_include": ["cellulitis-diabetes-steroid"], "conflicts": 1}
+  },
+  {
+    "name": "C. difficile with cUTI: shortest course",
+    "select": {"cards": ["c-diff", "cuti"], "mods": []},
+    "expect": {"fired_include": ["cdi-other-antibiotics"], "highlight": {"card": "c-diff", "match": "Stop as soon as possible"}}
+  },
+  {
+    "name": "C. difficile alone: no cross-infection note",
+    "select": {"cards": ["c-diff"], "mods": []},
+    "expect": {"fired_count": 0}
+  },
+  {
+    "name": "UGIB with syncope on anticoagulation",
+    "select": {"cards": ["ugib", "syncope"], "mods": ["anticoag"]},
+    "expect": {"fired_include": ["ugib-syncope", "ugib-anticoag"], "highlight": {"card": "ugib", "match": "no routine PCC, idarucizumab or andexanet"}, "mods_without_rules": []}
+  },
+  {
+    "name": "Single floor card: level of care comes from the card",
+    "select": {"cards": ["ugib"], "mods": []},
+    "expect": {"fired_count": 0, "level_section": "ugib"}
   }
 ]

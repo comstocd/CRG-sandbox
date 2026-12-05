@@ -229,7 +229,7 @@
       out.appendChild(el('section', null, [el('h2', null, ['Needs your decision'])].concat(result.reviews.map(function (r) { return ruleBox(r, 'review'); }))));
     }
     if (result.modsWithoutRules.length) {
-      out.appendChild(el('p', { class: 'muted' }, ['No interaction rules written yet for: ' + result.modsWithoutRules.map(function (id) { return modById[id].label; }).join(', ') + '.']));
+      out.appendChild(el('p', { class: 'muted' }, ['No interaction rules written yet for these cards with: ' + result.modsWithoutRules.map(function (id) { return modById[id].label; }).join(', ') + '.']));
     }
 
     /* combined workup */

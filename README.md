@@ -6,9 +6,9 @@ A test build of the combination-morbidity admission checklist for the Clinical R
 
 ## What is in it
 
-- 48 cards: the five Admission Checklists tabs (CAP, COPD exacerbation, heart failure, AF with RVR, sepsis), the 42 time-critical checklists, and an Influenza card written for this build from IDSA Influenza 2019.
-- 10 modifiers. Only HFrEF and prior MDR organism have rules so far; the app says so when you pick a modifier with none.
-- 16 interaction rules (`data/rules.json`), each with its trigger, sources (guideline, D:\Guidelines file number, locator) and the date it was checked.
+- 57 cards: the five Admission Checklists tabs (CAP, COPD exacerbation, heart failure, AF with RVR, sepsis), the 42 time-critical checklists, an Influenza card written from IDSA Influenza 2019, and 9 floor-admission cards built from the BTLC census (`data/source/floor/`): nonvariceal upper GI bleed, C. difficile, complicated UTI, cellulitis, hyponatremia, AKI, syncope, chest pain without established ACS, and delirium and falls.
+- 10 modifiers. HFrEF, CKD, MDR organism, cirrhosis, diabetes and anticoagulation have rules; immunosuppression, frailty, pregnancy and long QT have none yet. When a selected modifier has no rule for the selected cards, the app says so.
+- 31 interaction rules (`data/rules.json`), each with its trigger, sources (guideline, D:\Guidelines file number, locator) and the date it was checked.
 
 ## How it works
 

@@ -84,8 +84,10 @@
       });
     });
 
+    /* A selected modifier counts as covered only if a rule that names it fired for this
+       selection; a modifier with rules for other cards must not go silent here. */
     var modsWithRules = new Set();
-    data.rules.rules.forEach(function (r) {
+    fired.forEach(function (r) {
       var w = r.when || {};
       [].concat(w.all || [], w.any || []).forEach(function (t) { if (t.indexOf('mod:') === 0) { modsWithRules.add(t.slice(4)); } });
     });
