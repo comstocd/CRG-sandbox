@@ -602,12 +602,12 @@
       "type": "info",
       "when": {"all": ["card:anemia", "mod:ckd"]},
       "title": "Iron studies in CKD",
-      "text": "Ferritin is less accurate in CKD and chronic inflammation; read it with transferrin saturation and red cell indices.",
+      "text": "Ferritin is less accurate in CKD and chronic inflammation; read it with CRP or transferrin saturation (AGA), and with red cell indices.",
       "highlights": [
         {"card": "anemia", "match": "Chronic inflammation or CKD"}
       ],
       "sources": [
-        {"name": "AGA GI Evaluation of Iron Deficiency Anemia 2020", "file": "web: AAFP 2021;104:211 summary", "locator": "Diagnosing iron deficiency"},
+        {"name": "AGA GI Evaluation of Iron Deficiency Anemia 2020", "file": "155", "locator": "Rec 1 and comment (ferritin <45 ng/mL; inflammation and CKD)"},
         {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "8.4 synopsis (ferritin, TSAT, MCV, MCHC markers)"}
       ],
       "verified": "2026-12-05"

@@ -436,7 +436,7 @@ Sources: APA Delirium 2025, Statements 1-15 and Table 3 (D:\Guidelines 030b); AG
 ## Hip Fracture (medical co-management)
 <!-- id: hip-fracture; common; short: HIP FX -->
 
-Scope: low-energy hip fracture in an older adult, with medicine co-managing alongside orthopedics. Fixation choices belong to orthopedics and are listed for reference. AAOS 2021 is read from aaos.org; it is not filed in D:\Guidelines.
+Scope: low-energy hip fracture in an older adult, with medicine co-managing alongside orthopedics. Fixation choices belong to orthopedics and are listed for reference. AAOS 2021 (aaos.org) and ASH 2019 surgical VTE prevention (PMC) were read online; neither is filed in D:\Guidelines. CHEST 2022 perioperative antithrombotic guidance covers elective surgery only, so it is not used here.
 
 ### 1. Timing and cardiac risk
 
@@ -466,11 +466,11 @@ Scope: low-energy hip fracture in an older adult, with medicine co-managing alon
 
 | Item | Order |
 | --- | --- |
-| Analgesia | Multimodal, including a preoperative nerve block |
+| Analgesia | Multimodal, including a preoperative nerve block (fascia iliaca, femoral, or obturator) |
 | Anesthesia | Spinal or general; both are appropriate |
-| Tranexamic acid | Give it to reduce blood loss and transfusion |
+| Tranexamic acid | Give it to reduce blood loss and transfusion. AAOS gives no dose or route; use caution with strong thrombotic risk factors |
 | Transfusion | Asymptomatic after surgery: threshold no higher than 8 g/dL. AABB: 8 g/dL for orthopedic surgery and for preexisting cardiovascular disease |
-| VTE prophylaxis | Use it. AAOS names no agent or timing; the CHEST perioperative antithrombotic guideline is not filed |
+| VTE prophylaxis | Use it (AAOS: evidence insufficient to pick an agent or duration). ASH 2019: pharmacologic prophylaxis with LMWH or UFH; add mechanical prophylaxis; extended over short-term prophylaxis (major-surgery recommendation) |
 | Beta-blockers | Continue a stable dose; do not start one on the day of surgery |
 | Other HF medications | Compensated HF: continue GDMT except SGLT2 inhibitors. HFrEF: continuing an ACE inhibitor, ARB or ARNI is reasonable |
 | Anticoagulant after surgery | Resume after hemostasis; most patients need no bridging |
@@ -486,7 +486,7 @@ Not specified in source.
 
 Level-of-care source: AAOS Hip Fractures 2021 (aaos.org); ACC/AHA Perioperative 2024 (021).
 
-Sources: AAOS Management of Hip Fractures in Older Adults 2021, Recs 1-16 and Options (web: aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/hipfxcpg.pdf); AAOS 2021 Preoperative Checklist, anticoagulant and antiplatelet items (web: aaos.org, 2021-cpg-preoperative-checklist.pdf); ACC/AHA Perioperative Noncardiac Surgery 2024, 3.4, 4.1, 4.2.1, 6.3, 6.4.1, 7.2, 7.6 and its supportive text, 7.7, 8.4 (D:\Guidelines 021); AABB RBC Transfusion 2023, Rec 1 (151); ACC/AHA/HRS Syncope 2017, Table 7 (005).
+Sources: AAOS Management of Hip Fractures in Older Adults 2021, Recs 1-16, Options, and rationales for VTE prophylaxis, tranexamic acid, multimodal analgesia and surgical timing (web: aaos.org/globalassets/quality-and-practice-resources/hip-fractures-in-the-elderly/hipfxcpg.pdf); ASH 2019 Prevention of VTE in Surgical Hospitalized Patients, Recs 4, 7, 14 and 15 (web: PMC6963238); AAOS 2021 Preoperative Checklist, anticoagulant and antiplatelet items (web: aaos.org, 2021-cpg-preoperative-checklist.pdf); ACC/AHA Perioperative Noncardiac Surgery 2024, 3.4, 4.1, 4.2.1, 6.3, 6.4.1, 7.2, 7.6 and its supportive text, 7.7, 8.4 (D:\Guidelines 021); AABB RBC Transfusion 2023, Rec 1 (151); ACC/AHA/HRS Syncope 2017, Table 7 (005).
 
 ---
 
@@ -495,7 +495,7 @@ Sources: AAOS Management of Hip Fractures in Older Adults 2021, Recs 1-16 and Op
 ## Anemia and Iron Deficiency (inpatient)
 <!-- id: anemia; common; short: ANEMIA -->
 
-Scope: anemia found or worsening in a hospitalized adult. Active GI bleeding: use the Upper GI Bleed or Acute Variceal Hemorrhage card. Hemolysis, B12 and folate, and marrow workup are not covered: no anemia guideline is filed. AGA 2020 is read from published summaries; it is not filed in D:\Guidelines.
+Scope: anemia found or worsening in a hospitalized adult. Active GI bleeding: use the Upper GI Bleed or Acute Variceal Hemorrhage card. Hemolysis, B12 and folate, and marrow workup are not covered: no general anemia guideline is filed.
 
 ### 1. Classify
 
@@ -507,7 +507,7 @@ Scope: anemia found or worsening in a hospitalized adult. Active GI bleeding: us
 | Hemodynamically unstable | Yes / No. If yes: the transfusion thresholds in step 3 are for stable patients; treat the bleeding |
 | Ferritin <45 ng/mL | Yes / No. If yes: iron deficiency (AGA, in anemia) |
 | HF or surgery: ferritin <100, or 100-299 with TSAT <20% | Yes / No. If yes: iron deficiency by HF 2022 and ACC/AHA 2024 definitions |
-| Chronic inflammation or CKD | Yes / No. If yes: ferritin is less accurate |
+| Chronic inflammation or CKD | Yes / No. If yes: ferritin is less accurate; read it with CRP or transferrin saturation |
 | HFrEF with iron deficiency | Yes / No. If yes: IV iron (step 3) |
 | Orthopedic surgery or preexisting cardiovascular disease | Yes / No. If yes: transfusion threshold 8 g/dL |
 
@@ -515,10 +515,10 @@ Scope: anemia found or worsening in a hospitalized adult. Active GI bleeding: us
 
 - CBC with MCV and MCHC; ferritin, transferrin saturation, serum iron. MCV <80 fL or MCHC <27 g/dL also suggests iron deficiency
 - Document both anemia and iron deficiency before endoscopy
-- Iron deficiency in a man or postmenopausal woman without symptoms: bidirectional endoscopy (EGD and colonoscopy)
-- Celiac serology
-- Negative bidirectional endoscopy: noninvasive H. pylori testing (urea breath test; stool antigen or serology acceptable). No routine gastric biopsies for H. pylori
-- Negative bidirectional endoscopy, no symptoms: no routine capsule endoscopy
+- Iron deficiency in a man or postmenopausal woman without GI symptoms and no other clear cause: bidirectional endoscopy (EGD and colonoscopy) in the same session. Premenopausal woman: bidirectional endoscopy suggested over iron alone. GI symptoms: evaluate by the symptoms
+- Plausible celiac disease: serology first, small bowel biopsy only if positive
+- Negative bidirectional endoscopy: noninvasive H. pylori testing, treat if positive, rather than routine gastric biopsies. No routine gastric biopsies for atrophic gastritis
+- Capsule endoscopy: not routine after negative bidirectional endoscopy in uncomplicated, asymptomatic patients. That advice does not apply to hospitalized patients with acute or acute-on-chronic anemia, who may need small bowel evaluation; also consider it with anticoagulant or antiplatelet use
 
 ### 3. Treatment
 
@@ -529,7 +529,7 @@ Scope: anemia found or worsening in a hospitalized adult. Active GI bleeding: us
 | Transfusion, acute MI | Evidence is low certainty (AABB 2023); not resolved here |
 | Iron, HFrEF with iron deficiency | IV iron is reasonable to improve function and quality of life; oral iron does not replete stores in HF |
 | Iron, before elective surgery | Oral or IV iron is reasonable to reduce transfusion and raise hemoglobin |
-| Iron, negative GI workup and H. pylori negative | Trial of iron rather than capsule endoscopy |
+| Iron, negative bidirectional endoscopy, uncomplicated outpatient-type anemia | Trial of iron rather than routine capsule endoscopy |
 | ESAs in HF | No (harm) |
 | Tranexamic acid, surgery with expected blood loss | Reasonable |
 
@@ -539,4 +539,4 @@ Not specified in source.
 
 Level-of-care source: AABB RBC Transfusion 2023 (151).
 
-Sources: AABB RBC Transfusion 2023, Recs 1-2 and acute MI evidence summary (D:\Guidelines 151); AHA/ACC/HFSA Heart Failure 2022, standard laboratory evaluation and 10.1 anemia or iron deficiency recs and text (002); ACC/AHA Perioperative Noncardiac Surgery 2024, 8.4 recs and synopsis (021); ACG UGIB 2021, Rec 2 (100); ACC/AHA/HRS Syncope 2017, Table 7 (005); AGA Gastrointestinal Evaluation of Iron Deficiency Anemia 2020, as summarized by ASGE Journal Scan and AAFP 2021;104:211 (web).
+Sources: AABB RBC Transfusion 2023, Recs 1-2 and acute MI evidence summary (D:\Guidelines 151); AHA/ACC/HFSA Heart Failure 2022, standard laboratory evaluation and 10.1 anemia or iron deficiency recs and text (002); ACC/AHA Perioperative Noncardiac Surgery 2024, 8.4 recs and synopsis (021); ACG UGIB 2021, Rec 2 (100); ACC/AHA/HRS Syncope 2017, Table 7 (005); AGA Gastrointestinal Evaluation of Iron Deficiency Anemia 2020, Table 3 recommendations and comments, capsule endoscopy text (D:\Guidelines 155).
