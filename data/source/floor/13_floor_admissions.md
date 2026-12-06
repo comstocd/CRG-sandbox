@@ -307,9 +307,9 @@ Scope: syncope or near syncope admitted to medicine.
 | --- | --- |
 | Serious condition found: sustained or symptomatic VT, Mobitz II or third-degree block, symptomatic bradycardia or pauses, symptomatic SVT, device malfunction, ischemia, severe aortic stenosis, tamponade, HCM, severe prosthetic valve dysfunction, PE, aortic dissection, acute HF, moderate-severe LV dysfunction, severe anemia or GI bleeding, major trauma from the syncope, persistent vital sign abnormality | Yes / No. If yes: hospital evaluation and treatment |
 | Cardiac features: exertional or supine syncope, brief or no prodrome, palpitations first, known structural heart disease, abnormal cardiac exam, family history of premature sudden death | Yes / No. If yes: continuous ECG monitoring |
-| Orthostatic hypotension: SBP drop >=20 or DBP drop >=10 mm Hg within 3 min of standing | Yes / No. If yes: look for dehydration and hypotensive drugs |
+| Orthostatic hypotension: SBP drop >=20 or DBP drop >=10 mm Hg within 3 min of standing | Yes / No. If yes: look for dehydration and drugs that can cause hypotension |
 | Acute dehydration | Yes / No. If yes: oral or IV fluid bolus |
-| On drugs that may cause hypotension | Yes / No. If yes: reduce or withdraw in selected patients |
+| On drugs that may cause hypotension (diuretics, vasodilators, venodilators, negative chronotropes, sedatives) | Yes / No. If yes: reduce or withdraw in selected patients |
 | Structural heart disease suspected | Yes / No. If yes: TTE |
 
 ### 2. Workup
@@ -326,7 +326,7 @@ Scope: syncope or near syncope admitted to medicine.
 | --- | --- |
 | Suspected cardiac cause | Continuous ECG monitoring while admitted |
 | Dehydration | Oral or IV fluid bolus |
-| Hypotensive drugs | Reduce or withdraw in selected patients |
+| Drugs that can cause hypotension (diuretics, vasodilators, venodilators, negative chronotropes, sedatives) | Reduce or withdraw in selected patients; supervise for rebound supine hypertension or arrhythmia |
 | Serious condition | Treat the underlying cause (pacemaker or ICD, valve, bleeding) |
 
 ### Level of care

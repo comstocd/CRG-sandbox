@@ -445,7 +445,7 @@
       "type": "conflict",
       "when": {"all": ["card:hip-fracture", "card:syncope"]},
       "title": "Syncope workup with a hip fracture",
-      "text": "Run the syncope workup alongside the 24-48 h surgery target; treat first only a serious condition from Syncope step 1 (arrhythmia, severe aortic stenosis, GI bleeding, acute HF). Standing orthostatic vitals are not possible with the fracture: rely on the history and on hypotensive drugs. Suspected cardiac cause: telemetry. Suspected structural heart disease: TTE, which also serves the preoperative LV and valve assessment.",
+      "text": "Run the syncope workup alongside the 24-48 h surgery target; treat first only a serious condition from Syncope step 1 (arrhythmia, severe aortic stenosis, GI bleeding, acute HF). Standing orthostatic vitals are not possible with the fracture: rely on the history and review drugs that can cause hypotension (diuretics, vasodilators, venodilators, negative chronotropes, sedatives). Suspected cardiac cause: telemetry. Suspected structural heart disease: TTE, which also serves the preoperative LV and valve assessment.",
       "highlights": [
         {"card": "syncope", "match": "Orthostatic BP and HR: lying, sitting, immediately on standing, and after 3 min upright"},
         {"card": "hip-fracture", "match": "work up in parallel with the Syncope card"}
