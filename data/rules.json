@@ -439,6 +439,192 @@
         {"name": "IDSA Complicated UTI 2025", "file": "033", "locator": "Part 2, Rec I, Table 1, Figure 1"}
       ],
       "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-syncope",
+      "type": "conflict",
+      "when": {"all": ["card:hip-fracture", "card:syncope"]},
+      "title": "Syncope workup with a hip fracture",
+      "text": "Run the syncope workup alongside the 24-48 h surgery target; treat first only a serious condition from Syncope step 1 (arrhythmia, severe aortic stenosis, GI bleeding, acute HF). Standing orthostatic vitals are not possible with the fracture: rely on the history and on hypotensive drugs. Suspected cardiac cause: telemetry. Suspected structural heart disease: TTE, which also serves the preoperative LV and valve assessment.",
+      "highlights": [
+        {"card": "syncope", "match": "Orthostatic BP and HR: lying, sitting, immediately on standing, and after 3 min upright"},
+        {"card": "hip-fracture", "match": "work up in parallel with the Syncope card"}
+      ],
+      "sources": [
+        {"name": "ACC/AHA/HRS Syncope 2017", "file": "005", "locator": "2.3.1, 3.2.1, 3.2.4, 6.2, Table 7"},
+        {"name": "AAOS Hip Fractures in Older Adults 2021", "file": "web: aaos.org hipfxcpg.pdf", "locator": "Summary of Recommendations"},
+        {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "4.2.1, 6.4.1"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-hf",
+      "type": "conflict",
+      "when": {"all": ["card:hip-fracture", "card:heart-failure"]},
+      "title": "Heart failure before hip surgery",
+      "text": "Hold the SGLT2 inhibitor: ACC/AHA withholds it 3-4 days before elective surgery because of perioperative metabolic acidosis, so start or restart it after surgery rather than during this admission's GDMT push (timing is an extrapolation). Continue beta-blockers and other GDMT if compensated. Decompensated or unstable NYHA III-IV: cardiology consult. Worsening dyspnea or other change in status: assessing LV function is reasonable. BNP before surgery is reasonable. Transfusion threshold 8 g/dL.",
+      "highlights": [
+        {"card": "heart-failure", "match": "GDMT started or optimized (HFrEF: includes an SGLT2 inhibitor)"},
+        {"card": "hip-fracture", "match": "HF NYHA III-IV, decompensated or hemodynamically unstable"}
+      ],
+      "sources": [
+        {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "6.3 Recs 1-2 and synopsis, 4.2.1, 3.4, 7.7"},
+        {"name": "AABB RBC Transfusion 2023", "file": "151", "locator": "Rec 1"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-af",
+      "type": "info",
+      "when": {"all": ["card:hip-fracture", "card:af-rvr"]},
+      "title": "AF and hip surgery",
+      "text": "Keep a stable beta-blocker going through surgery; do not start one on the day of surgery. Anticoagulant: use the warfarin and DOAC rows on the Hip Fracture card. Resume after hemostasis; routine bridging is not recommended for most patients.",
+      "highlights": [
+        {"card": "hip-fracture", "match": "Resume after hemostasis; most patients need no bridging"}
+      ],
+      "sources": [
+        {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "7.6 Recs 3-4 and supportive text, 7.7 Recs 1 and 3"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-anticoag",
+      "type": "info",
+      "when": {"all": ["card:hip-fracture", "mod:anticoag"]},
+      "title": "Hip fracture on an anticoagulant",
+      "text": "Warfarin: AAOS checklist reverses with vitamin K and/or FFP; ACC/AHA uses PCC for rapid reversal when the drug effect is present. DOAC: check coagulation tests or a drug level; reverse (PCC, andexanet, or idarucizumab) only if an effect remains. Neuraxial anesthesia needs full interruption. Resume after hemostasis.",
+      "highlights": [
+        {"card": "hip-fracture", "match": "AAOS checklist: reverse with vitamin K and/or FFP"},
+        {"card": "hip-fracture", "match": "check coagulation tests or a drug level"}
+      ],
+      "sources": [
+        {"name": "AAOS 2021 Preoperative Checklist", "file": "web: aaos.org 2021-cpg-preoperative-checklist.pdf", "locator": "anticoagulant and antiplatelet items"},
+        {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "7.6 supportive text"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-anemia",
+      "type": "info",
+      "when": {"all": ["card:hip-fracture", "card:anemia"]},
+      "title": "Anemia with a hip fracture",
+      "text": "Transfusion threshold 8 g/dL (orthopedic surgery; AAOS: no higher than 8 g/dL after surgery if asymptomatic). Give tranexamic acid. Iron deficiency with HFrEF: IV iron is reasonable.",
+      "highlights": [
+        {"card": "anemia", "match": "Orthopedic surgery or preexisting cardiovascular disease"}
+      ],
+      "sources": [
+        {"name": "AAOS Hip Fractures in Older Adults 2021", "file": "web: aaos.org hipfxcpg.pdf", "locator": "Summary of Recommendations"},
+        {"name": "AABB RBC Transfusion 2023", "file": "151", "locator": "Rec 1"},
+        {"name": "AHA/ACC/HFSA Heart Failure 2022", "file": "002", "locator": "10.1, anemia or iron deficiency Rec 1"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-delirium",
+      "type": "info",
+      "when": {"all": ["card:hip-fracture", "card:delirium-falls"]},
+      "title": "Delirium and bone health after hip fracture",
+      "text": "Multimodal analgesia with a preoperative nerve block; no benzodiazepines unless a specific indication; avoid the Beers fall-risk drugs. Postmenopausal woman: start a bisphosphonate after the fracture (osteoporosis care is outside the AAOS guideline).",
+      "highlights": [
+        {"card": "delirium-falls", "match": "Fragility fracture in a postmenopausal woman"}
+      ],
+      "sources": [
+        {"name": "AAOS Hip Fractures in Older Adults 2021", "file": "web: aaos.org hipfxcpg.pdf", "locator": "Summary of Recommendations"},
+        {"name": "APA Delirium 2025", "file": "030b", "locator": "Statements 7 and 10"},
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 3, history of falls or fractures"},
+        {"name": "Endocrine Society Osteoporosis 2019", "file": "430", "locator": "Recs 1.1 and 2.1"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "hipfx-ckd",
+      "type": "info",
+      "when": {"all": ["card:hip-fracture", "mod:ckd"]},
+      "title": "Hip fracture with CKD",
+      "text": "Multimodal analgesia: avoid NSAIDs at CrCl <30; tramadol at CrCl <30, reduce immediate-release and avoid extended-release (Beers, older adults). Enoxaparin prophylaxis at CrCl <30: 30 mg SC once daily (FDA label regimen for surgical and medical prophylaxis). How long a DOAC stays active depends on renal clearance.",
+      "highlights": [
+        {"card": "hip-fracture", "match": "Multimodal, including a preoperative nerve block"}
+      ],
+      "sources": [
+        {"name": "AGS Beers Criteria 2023", "file": "189", "locator": "Table 6, kidney function (adults 65 and older)"},
+        {"name": "Lovenox FDA prescribing information (rev 5/2025)", "file": "web: DailyMed setid 3d263380-4f44-4fd8-aa2a-e69702ab258f", "locator": "section 2.3"},
+        {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "7.6 footnote: interruption timing and renal clearance"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "anemia-hf",
+      "type": "info",
+      "when": {"all": ["card:anemia"], "any": ["card:heart-failure", "mod:hfref"]},
+      "title": "Anemia with heart failure",
+      "text": "HF definition of iron deficiency: ferritin <100, or 100-299 with TSAT <20%. HFrEF with iron deficiency: IV iron is reasonable; oral iron does not replete stores in HF. No ESAs (harm). Preexisting cardiovascular disease: transfusion threshold 8 g/dL.",
+      "highlights": [
+        {"card": "anemia", "match": "HFrEF with iron deficiency"}
+      ],
+      "sources": [
+        {"name": "AHA/ACC/HFSA Heart Failure 2022", "file": "002", "locator": "10.1 anemia or iron deficiency Recs 1-2 and text"},
+        {"name": "AABB RBC Transfusion 2023", "file": "151", "locator": "Rec 1"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "anemia-ugib",
+      "type": "info",
+      "when": {"all": ["card:anemia", "card:ugib"]},
+      "title": "Anemia from upper GI bleeding",
+      "text": "The Upper GI Bleed card governs: transfuse at hemoglobin <7 g/dL, or 8 g/dL with preexisting cardiovascular disease (AABB). Endoscopy within 24 h is the GI evaluation for this admission.",
+      "highlights": [
+        {"card": "anemia", "match": "Transfusion, upper GI bleed"}
+      ],
+      "sources": [
+        {"name": "ACG UGIB 2021", "file": "100", "locator": "Recs 2 and 5"},
+        {"name": "AABB RBC Transfusion 2023", "file": "151", "locator": "Rec 1"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "anemia-syncope",
+      "type": "info",
+      "when": {"all": ["card:anemia", "card:syncope"]},
+      "title": "Syncope with anemia",
+      "text": "Severe anemia or GI bleeding is a serious condition that warrants hospital evaluation of syncope. Ask about melena and hematochezia; send iron studies before transfusing.",
+      "highlights": [
+        {"card": "syncope", "match": "severe anemia or GI bleeding"}
+      ],
+      "sources": [
+        {"name": "ACC/AHA/HRS Syncope 2017", "file": "005", "locator": "Table 7"},
+        {"name": "AHA/ACC/HFSA Heart Failure 2022", "file": "002", "locator": "standard laboratory evaluation (iron studies)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "anemia-ckd",
+      "type": "info",
+      "when": {"all": ["card:anemia", "mod:ckd"]},
+      "title": "Iron studies in CKD",
+      "text": "Ferritin is less accurate in CKD and chronic inflammation; read it with transferrin saturation and red cell indices.",
+      "highlights": [
+        {"card": "anemia", "match": "Chronic inflammation or CKD"}
+      ],
+      "sources": [
+        {"name": "AGA GI Evaluation of Iron Deficiency Anemia 2020", "file": "web: AAFP 2021;104:211 summary", "locator": "Diagnosing iron deficiency"},
+        {"name": "ACC/AHA Perioperative Noncardiac Surgery 2024", "file": "021", "locator": "8.4 synopsis (ferritin, TSAT, MCV, MCHC markers)"}
+      ],
+      "verified": "2026-12-05"
+    },
+    {
+      "id": "anemia-acs",
+      "type": "review",
+      "when": {"all": ["card:anemia", "card:acs-hospitalist"]},
+      "title": "Transfusion threshold in acute MI",
+      "text": "AABB 2023 rates the evidence for a restrictive threshold in acute MI as low certainty. A trial-based answer (MINT 2023) is not in the filed sources, so this build gives no threshold: decide with cardiology.",
+      "highlights": [
+        {"card": "anemia", "match": "Transfusion, acute MI"}
+      ],
+      "sources": [
+        {"name": "AABB RBC Transfusion 2023", "file": "151", "locator": "Table 3 and acute MI evidence summary"}
+      ],
+      "verified": "2026-12-05"
     }
   ]
 }

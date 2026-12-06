@@ -1,5 +1,5 @@
 /* Service worker: caches the app so it runs offline. CACHE changes on every build, which retires the old cache. */
-var CACHE = 'admit-builder-test-0.2.1-dd1869907b';
+var CACHE = 'admit-builder-test-0.3.0-d52973fa87';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 /* Install fetches fresh copies (cache: 'reload' skips the browser's HTTP cache, so a new

@@ -18,6 +18,9 @@ function check(name, ok, detail) {
 vignettes.forEach((v) => {
   const r = E.build(data, { cards: v.select.cards.slice(), mods: v.select.mods.slice() });
   const x = v.expect;
+  const KNOWN = ['fired_include', 'fired_exclude', 'fired_count', 'conflicts', 'reviews', 'cards_count', 'mods_without_rules', 'highlight', 'workup_item', 'level_section'];
+  Object.keys(x).forEach((k) => check(v.name + ': expectation key "' + k + '" is supported', KNOWN.includes(k)));
+  if (x.reviews !== undefined) { check(v.name + ': reviews ' + x.reviews, r.reviews.length === x.reviews, 'got ' + r.reviews.length); }
   (x.fired_include || []).forEach((id) => check(v.name + ': fires ' + id, r.fired.includes(id), 'fired = ' + r.fired.join(', ')));
   (x.fired_exclude || []).forEach((id) => check(v.name + ': does not fire ' + id, !r.fired.includes(id), 'fired = ' + r.fired.join(', ')));
   if (x.fired_count !== undefined) { check(v.name + ': fired count ' + x.fired_count, r.fired.length === x.fired_count, 'got ' + r.fired.length); }

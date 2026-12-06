@@ -128,5 +128,40 @@
     "name": "Single floor card: level of care comes from the card",
     "select": {"cards": ["ugib"], "mods": []},
     "expect": {"fired_count": 0, "level_section": "ugib"}
+  },
+  {
+    "name": "The case: syncope + hip fracture + heart failure + anemia",
+    "select": {"cards": ["syncope", "hip-fracture", "heart-failure", "anemia"], "mods": []},
+    "expect": {"fired_include": ["hipfx-syncope", "hipfx-hf", "hipfx-anemia", "anemia-hf", "anemia-syncope"], "conflicts": 2, "highlight": {"card": "heart-failure", "match": "GDMT started or optimized (HFrEF: includes an SGLT2 inhibitor)"}, "mods_without_rules": []}
+  },
+  {
+    "name": "Hip fracture alone: no rules, level of care from the card",
+    "select": {"cards": ["hip-fracture"], "mods": []},
+    "expect": {"fired_count": 0, "level_section": "hip-fracture"}
+  },
+  {
+    "name": "Hip fracture with AF on anticoagulation",
+    "select": {"cards": ["hip-fracture", "af-rvr"], "mods": ["anticoag"]},
+    "expect": {"fired_include": ["hipfx-af", "hipfx-anticoag"], "highlight": {"card": "hip-fracture", "match": "check coagulation tests or a drug level"}}
+  },
+  {
+    "name": "Hip fracture with delirium and CKD",
+    "select": {"cards": ["hip-fracture", "delirium-falls"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["hipfx-delirium", "hipfx-ckd", "ckd-delirium-drugs"]}
+  },
+  {
+    "name": "Anemia with HFrEF modifier (no HF card) still gets the iron rule",
+    "select": {"cards": ["anemia"], "mods": ["hfref"]},
+    "expect": {"fired_include": ["anemia-hf"]}
+  },
+  {
+    "name": "Anemia with UGIB and CKD",
+    "select": {"cards": ["anemia", "ugib"], "mods": ["ckd"]},
+    "expect": {"fired_include": ["anemia-ugib", "anemia-ckd"]}
+  },
+  {
+    "name": "Anemia with ACS: threshold left to the clinician",
+    "select": {"cards": ["anemia", "acs-hospitalist"], "mods": []},
+    "expect": {"fired_include": ["anemia-acs"], "reviews": 1}
   }
 ]
